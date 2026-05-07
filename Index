@@ -1,0 +1,433 @@
+# knowledgebaseAI2026May
+
+## A Structured Intelligence Repository of the Global AI Ecosystem, Models, Agents, Platforms, Infrastructure, Applications, Trends, and Evolution Landscape
+
+**Version:** 2026.MAY.v1
+**Repository Type:** Independent AI Knowledge Base
+**Purpose:** AI Ecosystem Intelligence Repository
+**License Suggestion:** MIT / Creative Commons Attribution
+**Maintainer:** Santhosh Ragavendra Shekar
+
+---
+
+# 1. Repository Vision
+
+knowledgebaseAI2026May is a structured and evolving intelligence repository documenting:
+
+* AI models
+* AI tools
+* AI companies
+* AI agents
+* AI infrastructure
+* AI ecosystems
+* AI modalities
+* AI trends
+* AI workflows
+* AI applications
+* AI evolution
+* AI comparisons
+* AI automation systems
+* AI orchestration frameworks
+* AI industry transformations
+
+The repository captures AI purely from:
+
+> existence, evolution, functionality, applications, ecosystems, capabilities, and strategic direction perspectives.
+
+---
+
+# 2. Core Repository Objectives
+
+## The repository aims to:
+
+* Track the evolution of global AI systems
+* Organize AI tools into structured taxonomies
+* Document AI capabilities and modalities
+* Map relationships between AI platforms and ecosystems
+* Capture real-world AI use cases
+* Track AI versions and variants
+* Analyze AI trends and market shifts
+* Compare competing AI systems
+* Build a future-ready AI intelligence graph
+
+---
+
+# 3. Repository Architecture
+
+# MASTER STRUCTURE
+
+```text
+knowledgebaseAI2026May/
+│
+├── 01_AI_Companies/
+├── 02_AI_Models/
+├── 03_AI_Tools/
+├── 04_AI_Agents/
+├── 05_AI_Categories/
+├── 06_AI_Modality/
+├── 07_AI_Ecosystems/
+├── 08_AI_Applications/
+├── 09_AI_Industries/
+├── 10_AI_Trends/
+├── 11_AI_Comparisons/
+├── 12_AI_Automation/
+├── 13_AI_Infrastructure/
+├── 14_AI_Workflows/
+├── 15_AI_Memory/
+├── 16_AI_Security/
+├── 17_AI_Governance/
+├── 18_AI_Evolution/
+├── 19_AI_Future/
+├── 20_AI_Research/
+├── datasets/
+├── ontology/
+├── taxonomy/
+├── relationships/
+└── README.md
+```
+
+---
+
+# 4. AI Company Intelligence
+
+| Company         | Country | Strategic Focus    | Key Products          |
+| --------------- | ------- | ------------------ | --------------------- |
+| OpenAI          | USA     | AGI, Agentic AI    | GPT, Codex, GPT Image |
+| Anthropic       | USA     | Safe Enterprise AI | Claude                |
+| Google DeepMind | USA     | Multimodal AI      | Gemini, Veo           |
+| Meta AI         | USA     | Open AI Ecosystems | Muse Spark            |
+| XAI             | USA     | Real-Time AI       | Grok                  |
+| Microsoft       | USA     | Enterprise AI      | Copilot               |
+| Nous Research   | USA     | Open Agents        | Hermes                |
+| Moonshot AI     | China   | Long-context AI    | Kimi                  |
+| Sarvam AI       | India   | Regional Voice AI  | Chanaka               |
+| Perplexity      | USA     | AI Search & Agents | Comet                 |
+
+---
+
+# 5. AI Model Repository
+
+| Model           | Company     | Category      | Core Capability      |
+| --------------- | ----------- | ------------- | -------------------- |
+| GPT-5.5         | OpenAI      | LLM           | Agentic reasoning    |
+| GPT Image 2     | OpenAI      | Visual AI     | Image generation     |
+| Claude Opus 4.7 | Anthropic   | LLM           | Coding + reasoning   |
+| Gemini 3.1      | Google      | Multimodal AI | Unified reasoning    |
+| Veo 3.1         | Google      | Video AI      | Cinematic generation |
+| Kimi K2.6       | Moonshot AI | Agentic AI    | Long coding          |
+| Cedance 2.0     | Unknown     | Video AI      | Physics realism      |
+| Muse Spark      | Meta        | Swarm AI      | Parallel agents      |
+
+---
+
+# 6. AI Category Taxonomy
+
+## Primary Categories
+
+* LLM AI
+* Agentic AI
+* Multimodal AI
+* Coding AI
+* Voice AI
+* Visual AI
+* Video AI
+* Search AI
+* AI Research
+* AI Analytics
+* AI Design
+* AI Productivity
+* AI Automation
+* AI Memory Systems
+* AI Governance
+* AI Infrastructure
+* AI Collaboration
+* AI Education
+* Edge AI
+* Offline AI
+* Robotics AI
+* Scientific AI
+
+---
+
+# 7. AI Modality Intelligence
+
+| Modality         | Description                       |
+| ---------------- | --------------------------------- |
+| Text AI          | Language reasoning and generation |
+| Voice AI         | Speech interaction and synthesis  |
+| Visual AI        | Image understanding               |
+| Video AI         | Motion generation                 |
+| Spatial AI       | AR/VR/digital twins               |
+| Predictive AI    | Forecasting                       |
+| Cognitive AI     | Planning and reasoning            |
+| Task AI          | Autonomous task execution         |
+| Collaborative AI | Multi-agent intelligence          |
+
+---
+
+# 8. AI Tool Repository Structure
+
+## Recommended Metadata Schema
+
+| Field               | Description             |
+| ------------------- | ----------------------- |
+| Tool Name           | Official product name   |
+| Parent Company      | Vendor                  |
+| AI Category         | Tool classification     |
+| Tool Type           | Platform/application    |
+| Version             | Current version         |
+| Variant             | Model variant           |
+| Launch Year         | Release year            |
+| Core Capability     | Primary function        |
+| AI Modality         | Supported modalities    |
+| Key Features        | Major functions         |
+| Ecosystem           | Connected platform      |
+| Integrations        | Connected apps          |
+| Agentic Level       | Level of autonomy       |
+| Use Cases           | Real-world applications |
+| Industry Use        | Industry adoption       |
+| Strengths           | Competitive advantages  |
+| Weaknesses          | Known limitations       |
+| Related Tools       | Similar tools           |
+| Pricing             | Free/Paid               |
+| Strategic Direction | Future positioning      |
+
+---
+
+# 9. AI Tool Intelligence Database
+
+| Tool                     | Category        | Core Function            | Use Cases              |
+| ------------------------ | --------------- | ------------------------ | ---------------------- |
+| OpenAI Codex             | Coding AI       | Autonomous coding        | App development        |
+| Claude Managed Agents    | Agentic AI      | Persistent agents        | Automation             |
+| ChatGPT Workspace Agents | Enterprise AI   | AI coworkers             | Team operations        |
+| Manus AI                 | Browser Agent   | Autonomous browsing      | Research               |
+| Lovable                  | Vibe Coding     | No-code app creation     | Startups               |
+| NotebookLM               | AI Research     | Knowledge synthesis      | Research               |
+| OpenArt SmartShot        | Visual AI       | Cinematic generation     | Storyboarding          |
+| Google Stitch            | Design AI       | Design-to-code           | UI systems             |
+| Hermes Agent             | Open Agent      | Self-improving agents    | Intelligence workflows |
+| OpenClaw                 | Telegram Agent  | Multi-agent workflows    | Inbox automation       |
+| GPT Image 2              | Image AI        | Visual generation        | Marketing              |
+| Veo 3.1                  | Video AI        | Cinematic AI video       | Media                  |
+| ElevenLabs               | Voice AI        | AI voice generation      | Audio                  |
+| Vapi                     | Voice Agents    | Phone AI                 | Receptionists          |
+| Retell                   | Voice AI        | Conversational AI        | Support systems        |
+| Julius AI                | AI Analytics    | Data analysis            | Excel intelligence     |
+| Gamma                    | Presentation AI | AI presentations         | Sales                  |
+| Firecrawl.dev            | AI Scraping     | Brand extraction         | Design systems         |
+| Obsidian                 | AI Memory       | Personal knowledge graph | Research memory        |
+
+---
+
+# 10. AI Ecosystem Relationships
+
+| Platform    | Connected Ecosystem   |
+| ----------- | --------------------- |
+| OpenAI      | GPT, Codex, GPT Image |
+| Anthropic   | Claude, Claude Code   |
+| Google      | Gemini, Veo, Stitch   |
+| Meta        | Muse Spark            |
+| Microsoft   | Copilot               |
+| Open Source | Hermes, OpenClaw      |
+
+---
+
+# 11. AI Comparison Intelligence
+
+| Tool A          | Tool B        | Winner      | Key Difference         |
+| --------------- | ------------- | ----------- | ---------------------- |
+| GPT-5.5         | Claude 4.7    | GPT-5.5     | Better agency          |
+| Claude 4.7      | GPT-5.5       | Claude      | Better isolated coding |
+| GPT Image 2     | Nano Banana   | GPT Image 2 | Better consistency     |
+| Cedance 2.0     | Veo 3.1       | Cedance     | Better physics         |
+| Claude Routines | Zapier        | Claude      | Self-healing           |
+| Z.AI            | Claude Sonnet | Z.AI        | Better design-to-code  |
+
+---
+
+# 12. AI Trend Observatory
+
+| Trend                         | Description                       |
+| ----------------------------- | --------------------------------- |
+| Agentic AI                    | AI executes tasks autonomously    |
+| Vibe Coding                   | Plain-English software generation |
+| Swarm Agents                  | Parallel AI execution             |
+| Self-Healing AI               | Adaptive workflow recovery        |
+| AI Orchestration              | Humans manage AI fleets           |
+| Edge AI                       | Offline/local AI                  |
+| AI Memory Systems             | Persistent AI context             |
+| AI Native Workflows           | AI-first enterprise operations    |
+| AI Receptionists              | Autonomous voice systems          |
+| AI Personal Operating Systems | AI-managed life/work systems      |
+
+---
+
+# 13. AI Automation Intelligence
+
+| Workflow                  | AI Function            | Output                |
+| ------------------------- | ---------------------- | --------------------- |
+| Morning Briefing          | Reads Slack/news       | Daily priorities      |
+| AI Receptionist           | Answers calls          | Appointments          |
+| Pre-Meeting Brief         | Scrapes LinkedIn/email | Intelligence briefing |
+| Pitch Deck Generator      | Reads meeting notes    | Presentations         |
+| Mission Control Dashboard | Monitors AI agents     | Live HUD              |
+
+---
+
+# 14. Agentic AI Intelligence
+
+| Agent            | Capability                | Infrastructure |
+| ---------------- | ------------------------- | -------------- |
+| Manus AI         | Browser automation        | Cloud browser  |
+| Hermes           | Self-improving memory     | VPS            |
+| OpenClaw         | Multi-agent orchestration | Telegram + VPS |
+| Workspace Agents | Team collaboration        | Slack          |
+| Claude Routines  | Persistent workflows      | Cloud          |
+
+---
+
+# 15. AI Infrastructure Intelligence
+
+| Infrastructure   | Purpose                |
+| ---------------- | ---------------------- |
+| MCP              | AI connectivity        |
+| RAG              | Grounded enterprise AI |
+| Vector Databases | Semantic memory        |
+| VPS              | 24/7 AI runtime        |
+| Edge AI          | Offline execution      |
+| Cloud Agents     | Persistent execution   |
+| GPU Clusters     | AI compute             |
+| Local Models     | Privacy-focused AI     |
+
+---
+
+# 16. AI Memory Systems
+
+| Memory Type           | Description             |
+| --------------------- | ----------------------- |
+| Context Memory        | Session memory          |
+| Persistent Memory     | Long-term AI memory     |
+| Vector Memory         | Semantic retrieval      |
+| Workflow Memory       | Automation recall       |
+| Organizational Memory | Enterprise intelligence |
+| Self-Improving Memory | AI learns over time     |
+
+---
+
+# 17. AI Workflow Replacement Intelligence
+
+| Traditional Workflow       | AI Workflow             |
+| -------------------------- | ----------------------- |
+| Manual coding              | Autonomous coding       |
+| Human storyboard artists   | AI cinematic generation |
+| Manual research            | AI research agents      |
+| Human receptionists        | AI voice agents         |
+| Manual competitor analysis | Swarm agents            |
+
+---
+
+# 18. AI Security Intelligence
+
+| Risk                 | Description             |
+| -------------------- | ----------------------- |
+| Permission Hijacking | Excessive app access    |
+| AI Hallucination     | False outputs           |
+| Shadow AI            | Unapproved AI usage     |
+| Data Leakage         | Sensitive data exposure |
+| Agent Drift          | AI behavioral deviation |
+| AI Dependency        | Human skill erosion     |
+
+---
+
+# 19. AI Evolution Timeline
+
+| Era                             | Dominant Capability   |
+| ------------------------------- | --------------------- |
+| Rule-Based Era                  | Logic systems         |
+| NLP Era                         | Language AI           |
+| Multimodal Era                  | Unified perception    |
+| Agentic Era                     | Autonomous execution  |
+| Swarm Era                       | Multi-agent systems   |
+| Organizational Intelligence Era | AI-native enterprises |
+
+---
+
+# 20. AI Industry Applications
+
+| Industry         | AI Applications   |
+| ---------------- | ----------------- |
+| Healthcare       | Diagnostics       |
+| Banking          | Risk prediction   |
+| Education        | AI tutoring       |
+| Software         | Autonomous coding |
+| Marketing        | AI creatives      |
+| Legal            | Contract analysis |
+| Customer Service | AI voice agents   |
+| Research         | AI synthesis      |
+
+---
+
+# 21. AI Future Signals
+
+## Emerging Future Areas
+
+* Autonomous Enterprises
+* AI-native Operating Systems
+* Swarm Intelligence
+* AI Employees
+* AI Governance Platforms
+* AI Memory Graphs
+* AI Infrastructure Wars
+* Human-AI Hybrid Teams
+* Self-Healing Organizations
+* AI Civilization Models
+
+---
+
+# 22. Recommended Taxonomy Standards
+
+## Naming Convention
+
+```text
+Company_Model_Version_Category
+```
+
+Example:
+
+```text
+OpenAI_GPT5.5_LLM
+Google_Veo3.1_VideoAI
+Anthropic_Claude4.7_AgenticAI
+```
+
+---
+
+# 23. Recommended Repository Expansion
+
+Future additions:
+
+* AI Ontology
+* AI Knowledge Graph
+* AI Relationship Maps
+* AI Capability Trees
+* AI Evolution Maps
+* AI Strategic Scoring
+* AI Dependency Graphs
+* AI Architecture Blueprints
+
+---
+
+# 24. Suggested GitHub README Footer
+
+```markdown
+knowledgebaseAI2026May is an evolving AI ecosystem intelligence repository documenting the rapidly changing global AI landscape, including models, tools, agents, platforms, infrastructure, applications, trends, and future signals.
+
+The repository is intended for researchers, strategists, technologists, AI practitioners, educators, enterprise leaders, and AI ecosystem observers.
+```
+
+---
+
+# Sources
+
+Compiled and synthesized from uploaded AI ecosystem datasets, tool intelligence notes, comparison intelligence datasets, and agentic AI workflow research.    
